@@ -1,0 +1,27 @@
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    text-align:center;
+    width:400px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#joke{
+    margin-top:20px;
+    font-size:20px;
+}

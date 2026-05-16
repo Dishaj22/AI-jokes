@@ -1,0 +1,80 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7, #c9d6ff);
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+}
+.container{
+    width: 90%;
+    max-width: 500px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    padding: 40px 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+h1{
+    font-size: 2rem;
+    color: #272323;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+#affirmation-text{
+    font-size: 1.2rem;
+    color: #131010;
+    line-height: 1.8;
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: white;
+    color: #ff5f8f;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: translateY(-3px) scale(1.05);
+    background: #ff5f8f;
+    color: rgb(209, 170, 170);
+    box-shadow: 0 8px 20px rgba(255,95,143,0.4);
+}
+button:active{
+    transform: scale(0.98);
+}
+
+@keyframes gradientMove{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
